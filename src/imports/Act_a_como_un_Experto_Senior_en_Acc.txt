@@ -1,0 +1,17 @@
+"Actúa como un Experto Senior en Accesibilidad Digital y Arquitecto de Software UX. Tu objetivo es diseñar una propuesta de reingeniería para la app 'SUSALUD Contigo', transformándola en una aplicación con Diseño Universal e inclusivo.
+
+Por favor, desarrolla un plan de diseño que elimine barreras bajo estos tres ejes:
+
+Barreras Sensoriales: Propón soluciones para usuarios con baja visión, ceguera o daltonismo (ej. contraste, escalabilidad de texto, compatibilidad con lectores de pantalla como TalkBack/VoiceOver).
+
+Barreras Motoras: Propón una arquitectura de interacción para usuarios con movilidad reducida o temblores (ej. zonas táctiles, navegación por voz, soporte para dispositivos de asistencia).
+
+Barreras Cognitivas: Define una estrategia de 'Carga Cognitiva Mínima' (ej. uso de iconografía universal, lenguaje claro/plano, micro-interacciones para guiar procesos críticos, y modo 'simplificado').
+
+Entregables requeridos:
+
+Un User Flow optimizado para la consulta de estado de seguro que sea altamente intuitivo.
+
+Una Guía de Estilos Accesibles (paleta de colores con contraste WCAG AAA, tipografía de alta legibilidad, jerarquía visual).
+
+Mantén un tono técnico pero enfocado en la usabilidad extrema."

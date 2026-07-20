@@ -21,6 +21,8 @@ import { ConsultaDenunciaScreen } from "./components/ConsultaDenunciaScreen";
 import { CalificarAtencionScreen } from "./components/CalificarAtencionScreen";
 import { VoiceCommandButton } from "./components/VoiceCommand";
 
+import iPhone_17 from "../imports/iphone17.png";
+
 // Sub-screens that render fullscreen (no bottom nav)
 const FULLSCREEN_SCREENS: Screen[] = [
   "establishments",
@@ -165,19 +167,28 @@ export default function App() {
               style={{
                 width: "min(390px, 100vw)",
                 height: "min(857px, 100vh)",
-                borderRadius: "clamp(0px, (100vw - 390px) * 999, 4rem)",
-                border: "clamp(0px, (100vw - 390px) * 999, 8px) solid #2D2D3E",
+                // borderRadius: "clamp(0px, (100vw - 390px) * 999, 4rem)",
+                // border: "clamp(0px, (100vw - 390px) * 999, 8px) solid #2D2D3E",
               }}
             >
-              {/* Notch */}
-              <div
-                aria-hidden="true"
-                className="absolute top-3 left-1/2 -translate-x-1/2 w-30 h-8 bg-[#0D1117] z-50 rounded-full border border-gray-800/10 shadow-sm"
+              <img
+                src={iPhone_17}
+                className="pointer-events-none absolute w-full h-full z-10"
               />
 
               <div
                 className="absolute inset-0 overflow-hidden"
                 // style={{ borderRadius: "inherit" }}
+                style={{
+                  // width: "min(390px, 100vw)",
+                  // height: "min(857px, 100vh)",
+                  borderRadius: "clamp(0px, (100vw - 390px) * 999, 3rem)",
+                  // border: "clamp(0px, (100vw - 390px) * 999, 8px) solid #2D2D3E",
+                  marginLeft: "15px",
+                  marginRight: "15px",
+                  marginTop: "40px",
+                  marginBottom: "40px",
+                }}
               >
                 <AuthGate />
               </div>
